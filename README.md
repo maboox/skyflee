@@ -2,6 +2,12 @@
 
 **▶️ بازی کن / Play: https://maboox.github.io/skyflee/**
 
+<p align="center">
+  <img src="docs/skyflee-1.jpg" alt="skyflee-1" width="260">
+  <img src="docs/skyflee-2.jpg" alt="skyflee-2" width="260">
+</p>
+
+
 بازی هواپیما و موشک از نمای بالا، الهام‌گرفته از سبک «Missiles!» با طراحی، نام‌ها و گرافیک کاملاً اختصاصی. بدون سرور، مناسب GitHub Pages، فارسی (پیش‌فرض) و انگلیسی، با فونت وزیرمتن داخل خود بازی.
 
 ## فارسی
